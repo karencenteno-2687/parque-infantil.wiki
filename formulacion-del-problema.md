@@ -1,2 +1,3 @@
-queremos renovar este parque con materiales nuevos mejorados y con mejor seguridad para los niños.
-para los niños es muy importante la diversión, en nuestro colegio existe el tiempo libre, y para ellos divertirse necesitan un espacio bueno y seguro como el parque infantil. 
+queremos crear una maqueta que visualice la solución del problema del parque  de la institución.
+
+ya que este tiene muy poca seguridad esta malo y los niños no pueden recrearsen. 
