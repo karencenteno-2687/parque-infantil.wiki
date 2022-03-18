@@ -1,0 +1,1 @@
+![Parque infantil](https://github.com/karencenteno-2687/parque-infantil/blob/main/IMG_20220318_111719.jpg)
