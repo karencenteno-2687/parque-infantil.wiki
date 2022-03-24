@@ -1,0 +1,1 @@
+El parque infantil del colegio esta malo y no tiene la seguridad que se necesita para que los niños se diviertan y pasen buenos momentos en el. Para los niños es muy importante la diversión, en nuestro colegio existe el tiempo libre, y para ellos divertirsen necesitan un espacio bueno y seguro.
