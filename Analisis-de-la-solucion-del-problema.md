@@ -1,0 +1,1 @@
+El parque infantil de nuestro colegio no esta en buenas condiciones ya que todo el parque esta en una zona inclinada, unos juegos del parque nos están buenos y pedazos de madera se salen de algunosde ellos, no tienen la suficiente seguridad ya que ellos se podrían aporrear y caer por lo inclinado que es el parque.
