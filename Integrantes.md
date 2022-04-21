@@ -1,4 +1,5 @@
 
-Cristina Isabel lescano mazo 
-Karen Dayana centeno salcedo
+1. Cristina Isabel Lascano mazo 
+
+1. Karen Dayana centeno salcedo
 
