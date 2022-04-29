@@ -1,0 +1,1 @@
+Los parques infantiles y las instalaciones recreativas ubicadas en el exterior ofrecen a los niños la posibilidad de jugar al aire libre y de hacer tanto amigos como ejercicio físico. Pero es importante asegurarse de que las instalaciones defectuosas, las superficies poco adecuadas y el comportamiento imprudente no les amarguen la diversión. 
