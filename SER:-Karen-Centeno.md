@@ -15,6 +15,7 @@ Era chevere porque tenia mucho mas tiempo de hacerlas, pero me sentia mas sola y
 **¿Qué ha sido lo más difícil, lo más curioso y lo mejor de este tiempo?**
 
 Lo mas dificil ha sido que tantas responsabilidades que he tenido durante este tiempo y lo mejor esque he aprendido mucho.
+Corregir oortografía y tildes
 
 **¿Cuál ha sido el impacto al terminar este primer semestre con el retorno a clases?**
 
